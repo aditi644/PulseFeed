@@ -1,0 +1,1040 @@
+{
+  "total_tweets": 330,
+  "sentiment_counts": {
+    "positive": 177,
+    "neutral": 131,
+    "negative": 22
+  },
+  "topic_counts": {
+    "AI": 36,
+    "Climate": 41,
+    "Sports": 35,
+    "Politics": 43,
+    "Tech": 49,
+    "Music": 43,
+    "Finance": 40,
+    "Health": 43
+  },
+  "topic_sentiment": {
+    "AI": {
+      "positive": 22,
+      "neutral": 13,
+      "negative": 1
+    },
+    "Climate": {
+      "positive": 21,
+      "neutral": 19,
+      "negative": 1
+    },
+    "Sports": {
+      "positive": 18,
+      "neutral": 15,
+      "negative": 2
+    },
+    "Politics": {
+      "positive": 28,
+      "neutral": 13,
+      "negative": 2
+    },
+    "Tech": {
+      "positive": 21,
+      "neutral": 20,
+      "negative": 8
+    },
+    "Music": {
+      "positive": 26,
+      "neutral": 16,
+      "negative": 1
+    },
+    "Finance": {
+      "positive": 22,
+      "neutral": 15,
+      "negative": 3
+    },
+    "Health": {
+      "positive": 19,
+      "neutral": 20,
+      "negative": 4
+    }
+  },
+  "volume_history": [
+    {
+      "ts": "09:00:00",
+      "count": 6
+    },
+    {
+      "ts": "09:00:01",
+      "count": 3
+    },
+    {
+      "ts": "09:00:02",
+      "count": 3
+    },
+    {
+      "ts": "09:00:03",
+      "count": 3
+    },
+    {
+      "ts": "09:00:04",
+      "count": 9
+    },
+    {
+      "ts": "09:00:05",
+      "count": 9
+    },
+    {
+      "ts": "09:00:06",
+      "count": 5
+    },
+    {
+      "ts": "09:00:07",
+      "count": 5
+    },
+    {
+      "ts": "09:00:08",
+      "count": 7
+    },
+    {
+      "ts": "09:00:09",
+      "count": 4
+    },
+    {
+      "ts": "09:00:10",
+      "count": 3
+    },
+    {
+      "ts": "09:00:11",
+      "count": 5
+    },
+    {
+      "ts": "09:00:12",
+      "count": 3
+    },
+    {
+      "ts": "09:00:13",
+      "count": 8
+    },
+    {
+      "ts": "09:00:14",
+      "count": 8
+    },
+    {
+      "ts": "09:00:15",
+      "count": 3
+    },
+    {
+      "ts": "09:00:16",
+      "count": 7
+    },
+    {
+      "ts": "09:00:17",
+      "count": 3
+    },
+    {
+      "ts": "09:00:18",
+      "count": 9
+    },
+    {
+      "ts": "09:00:19",
+      "count": 5
+    },
+    {
+      "ts": "09:00:20",
+      "count": 3
+    },
+    {
+      "ts": "09:00:21",
+      "count": 8
+    },
+    {
+      "ts": "09:00:22",
+      "count": 5
+    },
+    {
+      "ts": "09:00:23",
+      "count": 9
+    },
+    {
+      "ts": "09:00:24",
+      "count": 3
+    },
+    {
+      "ts": "09:00:25",
+      "count": 6
+    },
+    {
+      "ts": "09:00:26",
+      "count": 5
+    },
+    {
+      "ts": "09:00:27",
+      "count": 3
+    },
+    {
+      "ts": "09:00:28",
+      "count": 7
+    },
+    {
+      "ts": "09:00:29",
+      "count": 3
+    },
+    {
+      "ts": "09:00:30",
+      "count": 5
+    },
+    {
+      "ts": "09:00:31",
+      "count": 4
+    },
+    {
+      "ts": "09:00:32",
+      "count": 4
+    },
+    {
+      "ts": "09:00:33",
+      "count": 4
+    },
+    {
+      "ts": "09:00:34",
+      "count": 9
+    },
+    {
+      "ts": "09:00:35",
+      "count": 4
+    },
+    {
+      "ts": "09:00:36",
+      "count": 3
+    },
+    {
+      "ts": "09:00:37",
+      "count": 9
+    },
+    {
+      "ts": "09:00:38",
+      "count": 3
+    },
+    {
+      "ts": "09:00:39",
+      "count": 3
+    },
+    {
+      "ts": "09:00:40",
+      "count": 8
+    },
+    {
+      "ts": "09:00:41",
+      "count": 9
+    },
+    {
+      "ts": "09:00:42",
+      "count": 5
+    },
+    {
+      "ts": "09:00:43",
+      "count": 7
+    },
+    {
+      "ts": "09:00:44",
+      "count": 7
+    },
+    {
+      "ts": "09:00:45",
+      "count": 9
+    },
+    {
+      "ts": "09:00:46",
+      "count": 3
+    },
+    {
+      "ts": "09:00:47",
+      "count": 4
+    },
+    {
+      "ts": "09:00:48",
+      "count": 9
+    },
+    {
+      "ts": "09:00:49",
+      "count": 6
+    },
+    {
+      "ts": "09:00:50",
+      "count": 5
+    },
+    {
+      "ts": "09:00:51",
+      "count": 5
+    },
+    {
+      "ts": "09:00:52",
+      "count": 8
+    },
+    {
+      "ts": "09:00:53",
+      "count": 6
+    },
+    {
+      "ts": "09:00:54",
+      "count": 3
+    },
+    {
+      "ts": "09:00:55",
+      "count": 5
+    },
+    {
+      "ts": "09:00:56",
+      "count": 6
+    },
+    {
+      "ts": "09:00:57",
+      "count": 9
+    },
+    {
+      "ts": "09:00:58",
+      "count": 3
+    },
+    {
+      "ts": "09:00:59",
+      "count": 5
+    }
+  ],
+  "sentiment_history": [
+    {
+      "ts": "09:00:00",
+      "pos": 3,
+      "neu": 2,
+      "neg": 1
+    },
+    {
+      "ts": "09:00:01",
+      "pos": 3,
+      "neu": 3,
+      "neg": 3
+    },
+    {
+      "ts": "09:00:02",
+      "pos": 4,
+      "neu": 4,
+      "neg": 4
+    },
+    {
+      "ts": "09:00:03",
+      "pos": 5,
+      "neu": 4,
+      "neg": 6
+    },
+    {
+      "ts": "09:00:04",
+      "pos": 8,
+      "neu": 9,
+      "neg": 7
+    },
+    {
+      "ts": "09:00:05",
+      "pos": 13,
+      "neu": 12,
+      "neg": 8
+    },
+    {
+      "ts": "09:00:06",
+      "pos": 18,
+      "neu": 12,
+      "neg": 8
+    },
+    {
+      "ts": "09:00:07",
+      "pos": 19,
+      "neu": 13,
+      "neg": 11
+    },
+    {
+      "ts": "09:00:08",
+      "pos": 22,
+      "neu": 15,
+      "neg": 13
+    },
+    {
+      "ts": "09:00:09",
+      "pos": 23,
+      "neu": 17,
+      "neg": 14
+    },
+    {
+      "ts": "09:00:10",
+      "pos": 26,
+      "neu": 17,
+      "neg": 14
+    },
+    {
+      "ts": "09:00:11",
+      "pos": 29,
+      "neu": 19,
+      "neg": 14
+    },
+    {
+      "ts": "09:00:12",
+      "pos": 30,
+      "neu": 21,
+      "neg": 14
+    },
+    {
+      "ts": "09:00:13",
+      "pos": 30,
+      "neu": 27,
+      "neg": 16
+    },
+    {
+      "ts": "09:00:14",
+      "pos": 33,
+      "neu": 32,
+      "neg": 16
+    },
+    {
+      "ts": "09:00:15",
+      "pos": 33,
+      "neu": 35,
+      "neg": 16
+    },
+    {
+      "ts": "09:00:16",
+      "pos": 36,
+      "neu": 38,
+      "neg": 17
+    },
+    {
+      "ts": "09:00:17",
+      "pos": 37,
+      "neu": 40,
+      "neg": 17
+    },
+    {
+      "ts": "09:00:18",
+      "pos": 42,
+      "neu": 42,
+      "neg": 19
+    },
+    {
+      "ts": "09:00:19",
+      "pos": 44,
+      "neu": 43,
+      "neg": 21
+    },
+    {
+      "ts": "09:00:20",
+      "pos": 46,
+      "neu": 44,
+      "neg": 21
+    },
+    {
+      "ts": "09:00:21",
+      "pos": 49,
+      "neu": 49,
+      "neg": 21
+    },
+    {
+      "ts": "09:00:22",
+      "pos": 51,
+      "neu": 51,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:23",
+      "pos": 58,
+      "neu": 53,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:24",
+      "pos": 59,
+      "neu": 55,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:25",
+      "pos": 62,
+      "neu": 58,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:26",
+      "pos": 64,
+      "neu": 61,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:27",
+      "pos": 66,
+      "neu": 62,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:28",
+      "pos": 68,
+      "neu": 67,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:29",
+      "pos": 71,
+      "neu": 67,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:30",
+      "pos": 72,
+      "neu": 71,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:31",
+      "pos": 75,
+      "neu": 72,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:32",
+      "pos": 77,
+      "neu": 74,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:33",
+      "pos": 79,
+      "neu": 76,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:34",
+      "pos": 84,
+      "neu": 80,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:35",
+      "pos": 86,
+      "neu": 82,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:36",
+      "pos": 87,
+      "neu": 84,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:37",
+      "pos": 93,
+      "neu": 87,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:38",
+      "pos": 95,
+      "neu": 88,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:39",
+      "pos": 96,
+      "neu": 90,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:40",
+      "pos": 103,
+      "neu": 91,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:41",
+      "pos": 110,
+      "neu": 93,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:42",
+      "pos": 114,
+      "neu": 94,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:43",
+      "pos": 118,
+      "neu": 97,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:44",
+      "pos": 122,
+      "neu": 100,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:45",
+      "pos": 127,
+      "neu": 104,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:46",
+      "pos": 129,
+      "neu": 105,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:47",
+      "pos": 131,
+      "neu": 107,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:48",
+      "pos": 140,
+      "neu": 107,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:49",
+      "pos": 143,
+      "neu": 110,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:50",
+      "pos": 147,
+      "neu": 111,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:51",
+      "pos": 150,
+      "neu": 113,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:52",
+      "pos": 156,
+      "neu": 115,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:53",
+      "pos": 159,
+      "neu": 118,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:54",
+      "pos": 160,
+      "neu": 120,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:55",
+      "pos": 163,
+      "neu": 122,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:56",
+      "pos": 166,
+      "neu": 125,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:57",
+      "pos": 171,
+      "neu": 129,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:58",
+      "pos": 173,
+      "neu": 130,
+      "neg": 22
+    },
+    {
+      "ts": "09:00:59",
+      "pos": 177,
+      "neu": 131,
+      "neg": 22
+    }
+  ],
+  "recent_tweets": [
+    {
+      "id": 5118127116035358,
+      "handle": "@alex_j",
+      "text": "\ud83d\ude4c game changer for #Health",
+      "topic": "Health",
+      "sentiment": "positive",
+      "score": 0.496,
+      "location": "Tokyo",
+      "likes": 112,
+      "retweets": 217,
+      "ts": "09:00:59"
+    },
+    {
+      "id": 8129073372948657,
+      "handle": "@feedwatcher",
+      "text": "\ud83d\udcad interesting take on #Music  \u2014 update",
+      "topic": "Music",
+      "sentiment": "neutral",
+      "score": -0.168,
+      "location": "Paris",
+      "likes": 2305,
+      "retweets": 611,
+      "ts": "09:00:59"
+    },
+    {
+      "id": 5752788899323983,
+      "handle": "@ben_talks",
+      "text": "\ud83d\udc4f amazing progress in #Health \u2014 thread",
+      "topic": "Health",
+      "sentiment": "positive",
+      "score": 0.68,
+      "location": "Paris",
+      "likes": 1196,
+      "retweets": 675,
+      "ts": "09:00:59"
+    },
+    {
+      "id": 4092398693981763,
+      "handle": "@dailydave",
+      "text": "\u2728 absolutely love this #Tech \u2014 take",
+      "topic": "Tech",
+      "sentiment": "positive",
+      "score": 0.51,
+      "location": "Mumbai",
+      "likes": 2115,
+      "retweets": 558,
+      "ts": "09:00:59"
+    },
+    {
+      "id": 5682854603620261,
+      "handle": "@techscout",
+      "text": "\ud83d\udc4f thrilled about #Finance \u2014 take",
+      "topic": "Finance",
+      "sentiment": "positive",
+      "score": 0.695,
+      "location": "Mumbai",
+      "likes": 1600,
+      "retweets": 397,
+      "ts": "09:00:59"
+    },
+    {
+      "id": 5301773444838311,
+      "handle": "@lunacodes",
+      "text": "\u2728 absolutely love this #Finance  \u2014 update",
+      "topic": "Finance",
+      "sentiment": "positive",
+      "score": 0.707,
+      "location": "Paris",
+      "likes": 42,
+      "retweets": 491,
+      "ts": "09:00:58"
+    },
+    {
+      "id": 4143919463224499,
+      "handle": "@blobfish99",
+      "text": "\ud83d\udd25 fantastic news on #Climate \u2014 thread",
+      "topic": "Climate",
+      "sentiment": "positive",
+      "score": 0.654,
+      "location": "Paris",
+      "likes": 1831,
+      "retweets": 419,
+      "ts": "09:00:58"
+    },
+    {
+      "id": 2057560342395925,
+      "handle": "@feedwatcher",
+      "text": "\ud83d\udccc reading about #Politics",
+      "topic": "Politics",
+      "sentiment": "neutral",
+      "score": 0.085,
+      "location": "London",
+      "likes": 1582,
+      "retweets": 672,
+      "ts": "09:00:58"
+    },
+    {
+      "id": 9746040194530160,
+      "handle": "@priya_m",
+      "text": "\ud83e\udd14 discussion around #Finance  \u2014 update",
+      "topic": "Finance",
+      "sentiment": "neutral",
+      "score": 0.044,
+      "location": "Mumbai",
+      "likes": 1282,
+      "retweets": 752,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 9978820073451070,
+      "handle": "@notatroll",
+      "text": "\u2728 huge fan of #Tech",
+      "topic": "Tech",
+      "sentiment": "positive",
+      "score": 0.729,
+      "location": "Sydney",
+      "likes": 1348,
+      "retweets": 738,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 6395754929012010,
+      "handle": "@alex_j",
+      "text": "\ud83c\udf1f amazing progress in #Finance \u2014 take",
+      "topic": "Finance",
+      "sentiment": "positive",
+      "score": 0.371,
+      "location": "London",
+      "likes": 1586,
+      "retweets": 54,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 3781244262405535,
+      "handle": "@marketnerd",
+      "text": "\ud83d\udcac live coverage of #Music \u2014 take",
+      "topic": "Music",
+      "sentiment": "neutral",
+      "score": 0.119,
+      "location": "London",
+      "likes": 1439,
+      "retweets": 105,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 6207826604614092,
+      "handle": "@mia_writes",
+      "text": "\ud83d\udcca roundup of #Sports \u2014 take",
+      "topic": "Sports",
+      "sentiment": "neutral",
+      "score": 0.028,
+      "location": "Toronto",
+      "likes": 945,
+      "retweets": 788,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 6238847968515285,
+      "handle": "@mia_writes",
+      "text": "\ud83d\udcac live coverage of #Tech \u2014 take",
+      "topic": "Tech",
+      "sentiment": "neutral",
+      "score": 0.066,
+      "location": "Berlin",
+      "likes": 1280,
+      "retweets": 598,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 5195578573167471,
+      "handle": "@riya_dev",
+      "text": "\ud83d\udc4f game changer for #Tech \u2014 thread",
+      "topic": "Tech",
+      "sentiment": "positive",
+      "score": 0.215,
+      "location": "New York",
+      "likes": 1944,
+      "retweets": 364,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 2623116666025981,
+      "handle": "@data_daily",
+      "text": "\ud83d\udcaa absolutely love this #Politics \u2014 take",
+      "topic": "Politics",
+      "sentiment": "positive",
+      "score": 0.341,
+      "location": "Singapore",
+      "likes": 801,
+      "retweets": 197,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 9636399028772238,
+      "handle": "@priya_m",
+      "text": "\ud83d\ude0d fantastic news on #AI",
+      "topic": "AI",
+      "sentiment": "positive",
+      "score": 0.608,
+      "location": "Sydney",
+      "likes": 565,
+      "retweets": 377,
+      "ts": "09:00:57"
+    },
+    {
+      "id": 6940878754330613,
+      "handle": "@kai_stream",
+      "text": "\ud83d\udcf0 latest from #Tech  \u2014 update",
+      "topic": "Tech",
+      "sentiment": "neutral",
+      "score": 0.148,
+      "location": "Paris",
+      "likes": 1654,
+      "retweets": 287,
+      "ts": "09:00:56"
+    },
+    {
+      "id": 6471903428192553,
+      "handle": "@lunacodes",
+      "text": "\ud83d\udcf0 new article about #Climate",
+      "topic": "Climate",
+      "sentiment": "neutral",
+      "score": 0.152,
+      "location": "Toronto",
+      "likes": 681,
+      "retweets": 700,
+      "ts": "09:00:56"
+    },
+    {
+      "id": 5624108460505876,
+      "handle": "@riya_dev",
+      "text": "\ud83d\ude0d incredible work on #Music \u2014 thread",
+      "topic": "Music",
+      "sentiment": "positive",
+      "score": 0.512,
+      "location": "Tokyo",
+      "likes": 1770,
+      "retweets": 729,
+      "ts": "09:00:56"
+    },
+    {
+      "id": 5629163262328571,
+      "handle": "@data_daily",
+      "text": "\ud83c\udf89 best decision ever #Health",
+      "topic": "Health",
+      "sentiment": "positive",
+      "score": 0.212,
+      "location": "Sydney",
+      "likes": 767,
+      "retweets": 504,
+      "ts": "09:00:56"
+    },
+    {
+      "id": 5445678323139477,
+      "handle": "@priya_m",
+      "text": "\ud83d\ude4c thrilled about #Politics  \u2014 update",
+      "topic": "Politics",
+      "sentiment": "positive",
+      "score": 0.5,
+      "location": "Tokyo",
+      "likes": 775,
+      "retweets": 509,
+      "ts": "09:00:56"
+    },
+    {
+      "id": 6705610316161381,
+      "handle": "@anon_user",
+      "text": "\ud83d\udcad quick take on #Climate",
+      "topic": "Climate",
+      "sentiment": "neutral",
+      "score": 0.079,
+      "location": "London",
+      "likes": 2383,
+      "retweets": 574,
+      "ts": "09:00:56"
+    },
+    {
+      "id": 1920501676533872,
+      "handle": "@newswatcher",
+      "text": "\ud83d\udc4f best decision ever #AI  \u2014 update",
+      "topic": "AI",
+      "sentiment": "positive",
+      "score": 0.599,
+      "location": "Toronto",
+      "likes": 1505,
+      "retweets": 746,
+      "ts": "09:00:55"
+    },
+    {
+      "id": 7047174034954562,
+      "handle": "@notatroll",
+      "text": "\ud83d\udcca thoughts on #Climate \u2014 thread",
+      "topic": "Climate",
+      "sentiment": "neutral",
+      "score": 0.069,
+      "location": "London",
+      "likes": 261,
+      "retweets": 768,
+      "ts": "09:00:55"
+    },
+    {
+      "id": 3155000692058288,
+      "handle": "@newswatcher",
+      "text": "\ud83d\udd0d latest from #Tech",
+      "topic": "Tech",
+      "sentiment": "neutral",
+      "score": 0.061,
+      "location": "London",
+      "likes": 1950,
+      "retweets": 533,
+      "ts": "09:00:55"
+    },
+    {
+      "id": 3479424739792516,
+      "handle": "@ben_talks",
+      "text": "\ud83d\udd25 huge fan of #Climate",
+      "topic": "Climate",
+      "sentiment": "positive",
+      "score": 0.25,
+      "location": "S\u00e3o Paulo",
+      "likes": 325,
+      "retweets": 540,
+      "ts": "09:00:55"
+    },
+    {
+      "id": 1447283949319865,
+      "handle": "@mia_writes",
+      "text": "\ud83c\udf89 absolutely love this #AI \u2014 take",
+      "topic": "AI",
+      "sentiment": "positive",
+      "score": 0.419,
+      "location": "Toronto",
+      "likes": 1927,
+      "retweets": 651,
+      "ts": "09:00:55"
+    },
+    {
+      "id": 7786316842391986,
+      "handle": "@feedwatcher",
+      "text": "\ud83d\udd0d live coverage of #Politics",
+      "topic": "Politics",
+      "sentiment": "neutral",
+      "score": 0.022,
+      "location": "S\u00e3o Paulo",
+      "likes": 1052,
+      "retweets": 499,
+      "ts": "09:00:54"
+    },
+    {
+      "id": 7209599420075281,
+      "handle": "@dailydave",
+      "text": "\ud83d\udccc quick take on #AI",
+      "topic": "AI",
+      "sentiment": "neutral",
+      "score": -0.139,
+      "location": "S\u00e3o Paulo",
+      "likes": 2336,
+      "retweets": 51,
+      "ts": "09:00:54"
+    }
+  ],
+  "trending": {
+    "AI": 36.2,
+    "Climate": 43.0,
+    "Sports": 32.1,
+    "Politics": 40.5,
+    "Tech": 51.6,
+    "Music": 45.2,
+    "Finance": 43.2,
+    "Health": 43.9
+  },
+  "peak_hour": 9,
+  "start_time": "2025-03-15T09:00:00+00:00",
+  "tick": 59,
+  "last_updated": "09:00:59"
+}
