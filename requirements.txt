@@ -1,0 +1,35 @@
+# ============================================================
+# PulseFeed — Real-Time Social Sentiment Dashboard
+# Python 3.8+ required
+#
+# Core simulator (stream.py) uses ONLY the standard library:
+#   json, random, time, math, pathlib, datetime
+# No installation needed to run stream.py out of the box.
+#
+# Install optional packages below to connect a real Twitter
+# feed or upgrade to a neural sentiment model.
+#
+# Install with:
+#   pip install -r requirements.txt
+# ============================================================
+
+# ── Optional: Real Twitter / X API integration ───────────────
+# tweepy>=4.14.0
+
+# ── Optional: Lightweight rule-based sentiment (great for tweets) ─
+# vaderSentiment>=3.3.2
+
+# ── Optional: Neural sentiment model (state of the art) ──────
+# transformers>=4.35.0
+# torch>=2.0.0
+
+# ── Optional: Serve dashboard over HTTP (enables live file mode) ──
+# No package needed — use Python's built-in server:
+#   python -m http.server 8080
+
+# ── Optional: Production HTTP server ─────────────────────────
+# flask>=3.0.0
+
+# ── Optional: Data analysis & export ─────────────────────────
+# pandas>=1.5.0
+# numpy>=1.24.0
